@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+#navbar a:hover {
+    color: gold;
+}
+
+header {
+    text-align: center;
+    padding: 120px 20px 60px;
+    background-color: #0077cc;
+    color: white;
+}
+
+.tagline {
+    font-size: 22px;
+    font-style: italic;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background: black;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.social-links a:hover {
+    background-color: gold;
+    color: black;
+}
+
+section {
+    padding: 50px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: white;
+    padding: 20px;
+    border: 2px solid #ccc;
+    margin-top: 20px;
+}
+
+.about-container img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.bio {
+    font-size: 18px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background-color: #0077cc;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    width: 150px;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: white;
+    width: 300px;
+    margin: 15px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    text-align: center;
+}
+
+.project-card img {
+    width: 100%;
+}
+
+.project-card button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #0077cc;
+    color: white;
+    cursor: pointer;
+}
+
+.project-card button:hover {
+    background-color: green;
+}
+
+#contact {
+    text-align: center;
+    background-color: #222;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
